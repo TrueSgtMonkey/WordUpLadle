@@ -1,0 +1,144 @@
+[gd_scene format=3 uid="uid://cbjqngyie3rko"]
+
+[ext_resource type="Script" uid="uid://br442iej326o4" path="res://word_up_ladle.gd" id="1_6dwmu"]
+[ext_resource type="PackedScene" uid="uid://cny4rbjuxa8do" path="res://character_box.tscn" id="1_24jh8"]
+
+[node name="WordUpLadle" type="CenterContainer" unique_id=1460508403]
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+size_flags_horizontal = 22
+size_flags_vertical = 22
+offset_transform_enabled = true
+script = ExtResource("1_6dwmu")
+
+[node name="VerticalRows" type="VBoxContainer" parent="." unique_id=743815931]
+layout_mode = 2
+
+[node name="Row0" type="HBoxContainer" parent="VerticalRows" unique_id=450124518]
+layout_mode = 2
+
+[node name="CB1" parent="VerticalRows/Row0" unique_id=250205231 instance=ExtResource("1_24jh8")]
+layout_mode = 2
+
+[node name="CB2" parent="VerticalRows/Row0" unique_id=1374950803 instance=ExtResource("1_24jh8")]
+layout_mode = 2
+
+[node name="CB3" parent="VerticalRows/Row0" unique_id=568022864 instance=ExtResource("1_24jh8")]
+layout_mode = 2
+
+[node name="CB4" parent="VerticalRows/Row0" unique_id=244697771 instance=ExtResource("1_24jh8")]
+layout_mode = 2
+
+[node name="CB5" parent="VerticalRows/Row0" unique_id=1666108179 instance=ExtResource("1_24jh8")]
+layout_mode = 2
+
+[node name="CB6" parent="VerticalRows/Row0" unique_id=875415487 instance=ExtResource("1_24jh8")]
+layout_mode = 2
+
+[node name="Row1" type="HBoxContainer" parent="VerticalRows" unique_id=1669359958]
+layout_mode = 2
+
+[node name="CB1" parent="VerticalRows/Row1" unique_id=1837737351 instance=ExtResource("1_24jh8")]
+layout_mode = 2
+
+[node name="CB2" parent="VerticalRows/Row1" unique_id=380360084 instance=ExtResource("1_24jh8")]
+layout_mode = 2
+
+[node name="CB3" parent="VerticalRows/Row1" unique_id=1327887053 instance=ExtResource("1_24jh8")]
+layout_mode = 2
+
+[node name="CB4" parent="VerticalRows/Row1" unique_id=184980723 instance=ExtResource("1_24jh8")]
+layout_mode = 2
+
+[node name="CB5" parent="VerticalRows/Row1" unique_id=453288763 instance=ExtResource("1_24jh8")]
+layout_mode = 2
+
+[node name="CB6" parent="VerticalRows/Row1" unique_id=1843834323 instance=ExtResource("1_24jh8")]
+layout_mode = 2
+
+[node name="Row2" type="HBoxContainer" parent="VerticalRows" unique_id=1753906649]
+layout_mode = 2
+
+[node name="CB1" parent="VerticalRows/Row2" unique_id=2132024545 instance=ExtResource("1_24jh8")]
+layout_mode = 2
+
+[node name="CB2" parent="VerticalRows/Row2" unique_id=395553295 instance=ExtResource("1_24jh8")]
+layout_mode = 2
+
+[node name="CB3" parent="VerticalRows/Row2" unique_id=679806818 instance=ExtResource("1_24jh8")]
+layout_mode = 2
+
+[node name="CB4" parent="VerticalRows/Row2" unique_id=1208374270 instance=ExtResource("1_24jh8")]
+layout_mode = 2
+
+[node name="CB5" parent="VerticalRows/Row2" unique_id=210643477 instance=ExtResource("1_24jh8")]
+layout_mode = 2
+
+[node name="CB6" parent="VerticalRows/Row2" unique_id=1440972460 instance=ExtResource("1_24jh8")]
+layout_mode = 2
+
+[node name="Row3" type="HBoxContainer" parent="VerticalRows" unique_id=446411767]
+layout_mode = 2
+
+[node name="CB1" parent="VerticalRows/Row3" unique_id=2076270222 instance=ExtResource("1_24jh8")]
+layout_mode = 2
+
+[node name="CB2" parent="VerticalRows/Row3" unique_id=936080592 instance=ExtResource("1_24jh8")]
+layout_mode = 2
+
+[node name="CB3" parent="VerticalRows/Row3" unique_id=1230515821 instance=ExtResource("1_24jh8")]
+layout_mode = 2
+
+[node name="CB4" parent="VerticalRows/Row3" unique_id=1514409946 instance=ExtResource("1_24jh8")]
+layout_mode = 2
+
+[node name="CB5" parent="VerticalRows/Row3" unique_id=1321295746 instance=ExtResource("1_24jh8")]
+layout_mode = 2
+
+[node name="CB6" parent="VerticalRows/Row3" unique_id=969630988 instance=ExtResource("1_24jh8")]
+layout_mode = 2
+
+[node name="Row4" type="HBoxContainer" parent="VerticalRows" unique_id=335498322]
+layout_mode = 2
+
+[node name="CB1" parent="VerticalRows/Row4" unique_id=768545950 instance=ExtResource("1_24jh8")]
+layout_mode = 2
+
+[node name="CB2" parent="VerticalRows/Row4" unique_id=2090438155 instance=ExtResource("1_24jh8")]
+layout_mode = 2
+
+[node name="CB3" parent="VerticalRows/Row4" unique_id=1227459318 instance=ExtResource("1_24jh8")]
+layout_mode = 2
+
+[node name="CB4" parent="VerticalRows/Row4" unique_id=320070183 instance=ExtResource("1_24jh8")]
+layout_mode = 2
+
+[node name="CB5" parent="VerticalRows/Row4" unique_id=1159150485 instance=ExtResource("1_24jh8")]
+layout_mode = 2
+
+[node name="CB6" parent="VerticalRows/Row4" unique_id=988109496 instance=ExtResource("1_24jh8")]
+layout_mode = 2
+
+[node name="Row5" type="HBoxContainer" parent="VerticalRows" unique_id=656717647]
+layout_mode = 2
+
+[node name="CB1" parent="VerticalRows/Row5" unique_id=1346825540 instance=ExtResource("1_24jh8")]
+layout_mode = 2
+
+[node name="CB2" parent="VerticalRows/Row5" unique_id=1915147542 instance=ExtResource("1_24jh8")]
+layout_mode = 2
+
+[node name="CB3" parent="VerticalRows/Row5" unique_id=49059033 instance=ExtResource("1_24jh8")]
+layout_mode = 2
+
+[node name="CB4" parent="VerticalRows/Row5" unique_id=195455710 instance=ExtResource("1_24jh8")]
+layout_mode = 2
+
+[node name="CB5" parent="VerticalRows/Row5" unique_id=1392285787 instance=ExtResource("1_24jh8")]
+layout_mode = 2
+
+[node name="CB6" parent="VerticalRows/Row5" unique_id=854867373 instance=ExtResource("1_24jh8")]
+layout_mode = 2
